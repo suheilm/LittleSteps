@@ -1,0 +1,9 @@
+streamlit>=1.45,<2
+langchain>=1.2,<2
+langchain-openai>=1,<2
+langgraph-checkpoint-sqlite>=3
+langchain-mcp-adapters>=0.2
+mcp>=1.12,<2
+mem0ai>=1
+python-dotenv
+pytest

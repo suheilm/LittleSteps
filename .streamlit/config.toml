@@ -1,0 +1,17 @@
+[theme]
+base="light"
+primaryColor="#38624c"
+backgroundColor="#f8f3e9"
+secondaryBackgroundColor="#e1ebdd"
+textColor="#234638"
+borderColor="#d2dbca"
+baseRadius="large"
+
+[browser]
+gatherUsageStats=false
+
+[server]
+address="127.0.0.1"
+
+[client]
+toolbarMode="minimal"

@@ -1,0 +1,26 @@
+{
+"breakfast": [
+["Banana dosa","banana rice lentil",20],
+["Apple oat porridge","apple oats",12],
+["Strawberry yogurt mash","strawberry milk",5],
+["Pumpkin rice porridge","pumpkin rice",20],
+["Pear oats","pear oats",12],
+["Carrot pancakes","carrot wheat egg",18],
+["Sweet potato mash","sweet potato",20],
+["Mango rice pudding","mango rice milk",25]],
+"lunch": [
+["Carrot rice","carrot rice",20],
+["Lentil pumpkin mash","lentil pumpkin",25],
+["Spinach dal","spinach lentil",25],
+["Zucchini pasta","zucchini wheat tomato",20],
+["Pea rice mash","pea rice",20],
+["Cauliflower potato mash","cauliflower potato",20],
+["Tomato rice","tomato rice",20]],
+"dinner": [
+["Carrot dal soup","carrot lentil",25],
+["Pumpkin pasta","pumpkin wheat",20],
+["Sweet potato dal","sweet potato lentil",25],
+["Zucchini rice","zucchini rice",20],
+["Broccoli mash","broccoli potato",18],
+["Carrot oat porridge","carrot oats",15],
+["Tomato lentil stew","tomato lentil",30]]}
